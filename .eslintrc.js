@@ -6,7 +6,7 @@ module.exports = {
         "quotes": ["error", "double"],
         "semi": ["error", "always"],
         "space-before-function-paren": ["error", "never"],
-        "linebreak-style": ["error", "windows"],
+        "linebreak-style": ["error", "unix"],
         "mocha/no-exclusive-tests": "error"
     },
     "env": {
